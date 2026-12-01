@@ -170,4 +170,8 @@ select *
 from sales.employees
 order by salary desc
 --==============================================
-
+--Q15. Show the first 5 employees ordered by "last_name" in ascending order.
+select top 5 *
+from sales.employees
+order by last_name asc
+--==============================================
