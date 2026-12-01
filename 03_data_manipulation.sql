@@ -114,7 +114,7 @@ where salary between 40000 and 60000
 
 select trim(CONCAT(first_name , ' ' , last_name)) as [full name]
 from sales.employees
-where trim(CONCAT(first_name , ' ' , last_name)) like '%man%'
+where CONCAT(first_name , ' ' , last_name) like '%man%'
 
 --trim() due to null :)
 /*
@@ -144,4 +144,8 @@ where first_name+last_name like '%man%'     --1. 'hgma' + 'ndlkdlk'   => will ap
 --                                            2.  'man' + null        => will not appear because  null + any thing = null     
 */
 --==============================================
-
+--Q11. Display employees with a NULL value in the "hire_date" column.
+select *
+from sales.employees
+where hire_date is null
+--==============================================
