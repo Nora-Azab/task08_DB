@@ -110,3 +110,38 @@ select *
 from sales.employees
 where salary between 40000 and 60000
 --==============================================
+--Q10. Show employees with names containing the substring 'man'.
+
+select trim(CONCAT(first_name , ' ' , last_name)) as [full name]
+from sales.employees
+where trim(CONCAT(first_name , ' ' , last_name)) like '%man%'
+
+--trim() due to null :)
+/*
+--test :
+insert into sales.employees(first_name)
+values('man')
+insert into sales.employees(first_name , last_name)
+values('ma' , 'n')
+-----
+select CONCAT(first_name , '   ' , last_name) as [full name]
+from sales.employees
+*/
+-----
+/*
+select *
+from sales.employees    -- 1 row
+where first_name like '%man%'
+--------
+select *             -- 4 rows
+from sales.employees
+where last_name like '%man%'
+
+-------
+select *               -- 5 rows     wrong => 
+from sales.employees
+where first_name+last_name like '%man%'     --1. 'hgma' + 'ndlkdlk'   => will appear but it's wrong
+--                                            2.  'man' + null        => will not appear because  null + any thing = null     
+*/
+--==============================================
+
