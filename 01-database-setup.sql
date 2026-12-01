@@ -35,3 +35,14 @@ create table sales.employees
 )
 --exec sp_help 'sales.employees'
 --==============================================
+--Q04. Alter the "employees" table to add a new column named "hire_date" with the data type DATE.
+go
+alter table sales.employees
+--add hire_date datetime2
+add hire_date date
+go
+--==============================================
+
+
+
+
