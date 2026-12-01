@@ -149,3 +149,14 @@ select *
 from sales.employees
 where hire_date is null
 --==============================================
+--Q12. Select employees with a salary in the set (40000, 45000, 50000).
+select *
+from sales.employees
+where salary in(40000,45000,50000)
+
+/*
+insert into sales.employees(salary)
+values(50000)
+*/
+--==============================================
+
