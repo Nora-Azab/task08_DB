@@ -77,3 +77,22 @@ select *
 from sales.employees
 where salary > 50000
 --==============================================
+--Q06. Retrieve employees hired in the year 2020.
+select *
+from sales.employees
+--where hire_date  between '2020-01-01' and '2020-12-31'
+where hire_date >= '2020-01-01' and hire_date < '2021-01-01'   -- between: (>= & <=)   it's wrong
+
+/*
+select hire_date
+from sales.employees
+order by hire_date
+------
+select GETDATE().YEAR   --wrong
+
+select  YEAR(GETDATE()) --2026
+select  eomonth(GETDATE()) --2026-12-31
+select  eomonth('2026-02-01') --2026-02-28
+*/
+--==============================================
+
