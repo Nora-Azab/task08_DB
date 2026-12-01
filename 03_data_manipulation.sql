@@ -183,4 +183,14 @@ from sales.employees
 where salary > 55000 and hire_date>='2020-01-01' and hire_date <'2021-01-01'
 --to allow efficient index usage if there is index on hire_date :)
 --==============================================
+--Q17. Select employees whose first name is 'John' or 'Jane'.
+select *
+from sales.employees
+where first_name in ('John' , 'Jane')
+
+/*
+insert into sales.employees(first_name)
+values('Jane'),('John')
+*/
+--==============================================
 
