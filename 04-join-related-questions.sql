@@ -34,4 +34,15 @@ drop table sales.employees
 alter table sales.employees
 add department_id int references departments(department_id)
 --=====================================================
+--Q27. Retrieve all employees with their department names (Use INNER JOIN).
+
+select * from sales.employees
+select * from departments
+--------
+select e.* , d.department_name
+from sales.employees e 
+inner join departments d
+on d.department_id = e.department_id
+--=====================================================
+
 
