@@ -105,3 +105,8 @@ select top 10 *
 from sales.employees
 order by salary desc
 --==============================================
+--Q09. Find employees with salaries between 40000 and 60000.
+select *
+from sales.employees
+where salary between 40000 and 60000
+--==============================================
