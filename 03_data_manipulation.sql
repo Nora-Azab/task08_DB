@@ -209,3 +209,13 @@ select *
 from sales.employees
 where salary > (select avg(salary) from sales.employees)
 --==============================================
+--Q20.Display the 3rd to 7th highest-paid employees. (Use OFFSET and FETCH)
+
+select *
+from sales.employees
+order by salary desc
+offset 2 rows
+fetch next 5 rows only
+
+--offset n rows fetch next m rows  => must with order by :)
+--==============================================
