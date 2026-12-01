@@ -95,4 +95,8 @@ select  eomonth(GETDATE()) --2026-12-31
 select  eomonth('2026-02-01') --2026-02-28
 */
 --==============================================
-
+--Q07. List employees whose last names start with 'S'.
+select *
+from sales.employees
+where last_name like 'S%'
+--==============================================
