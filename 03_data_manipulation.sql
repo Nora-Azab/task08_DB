@@ -199,4 +199,13 @@ from sales.employees
 where salary <= 55000 and hire_date > '2022-01-01'
 
 --==============================================
-
+--Q19. Retrieve employees with a salary greater than the average salary.
+--select *
+--from sales.employees
+--where salary > avg(salary) -- wrong    An aggregate may not appear in the WHERE clause
+-------
+-- avg = 132031.408118
+select *
+from sales.employees
+where salary > (select avg(salary) from sales.employees)
+--==============================================
