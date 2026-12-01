@@ -29,5 +29,9 @@ drop table sales.employees
 --------
 */
 --=====================================================
+--Q26. Assign each employee to a department by creating a "department_id" column in "employees" and making it a foreign key referencing "departments".department_id.
 
+alter table sales.employees
+add department_id int references departments(department_id)
+--=====================================================
 
