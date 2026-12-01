@@ -100,3 +100,8 @@ select *
 from sales.employees
 where last_name like 'S%'
 --==============================================
+--Q08. Display the top 10 highest-paid employees.
+select top 10 *
+from sales.employees
+order by salary desc
+--==============================================
