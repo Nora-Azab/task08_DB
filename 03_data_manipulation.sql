@@ -235,3 +235,11 @@ from sales.employees
 where salary>50000 and last_name like '[^A]%'
 
 --==============================================
+--Q23. Display employees with a salary that is not NULL.
+select *
+from sales.employees
+where salary is not null
+
+--insert into sales.employees(first_name)
+--values('nour')
+--==============================================
