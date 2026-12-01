@@ -42,7 +42,3 @@ alter table sales.employees
 add hire_date date
 go
 --==============================================
-
-
-
-
