@@ -175,3 +175,12 @@ select top 5 *
 from sales.employees
 order by last_name asc
 --==============================================
+--Q16. Display employees with a salary greater than 55000 and hired in 2020.
+select *
+from sales.employees
+--where salary > 55000 and year(hire_date)='2020'
+----using year() in where -> will make sql server prevent using index and its benifits so
+where salary > 55000 and hire_date>='2020-01-01' and hire_date <'2021-01-01'
+--to allow efficient index usage if there is index on hire_date :)
+--==============================================
+
