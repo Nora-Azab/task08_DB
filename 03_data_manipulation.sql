@@ -229,4 +229,9 @@ order by first_name , last_name
 --insert into sales.employees(last_name , hire_date)
 --values('dodo' , '2021-01-02')
 --==============================================
+--Q22. Retrieve employees with a salary > 50000 and last name not starting with 'A'.
+select *
+from sales.employees
+where salary>50000 and last_name like '[^A]%'
 
+--==============================================
