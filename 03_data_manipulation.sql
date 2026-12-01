@@ -165,3 +165,9 @@ from sales.employees
 where hire_date between '2020-01-01' and '2021-01-01'
 
 --==============================================
+--Q14. List employees with salaries in descending order.
+select *
+from sales.employees
+order by salary desc
+--==============================================
+
