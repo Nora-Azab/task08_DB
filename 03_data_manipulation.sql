@@ -243,3 +243,9 @@ where salary is not null
 --insert into sales.employees(first_name)
 --values('nour')
 --==============================================
+--Q24. Show employees with names containing 'e' or 'i' and a salary > 45000.
+select *
+from sales.employees
+where salary > 45000 and (first_name like '%[ei]%' or last_name like '%[ei]%' )
+--==============================================
+
