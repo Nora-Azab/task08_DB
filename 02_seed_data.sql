@@ -103,3 +103,7 @@ insert into sales.employees (employee_id, first_name, last_name, salary, hire_da
 insert into sales.employees (employee_id, first_name, last_name, salary, hire_date) values (99, 'Randi', 'Lumby', 31610.22, '6/12/2011');
 insert into sales.employees (employee_id, first_name, last_name, salary, hire_date) values (100, 'Llewellyn', 'McMorran', 114639.61, '11/29/2023');
 --==============================================
+--will seed sales.Employee after making employee_id => pk
+
+
+
