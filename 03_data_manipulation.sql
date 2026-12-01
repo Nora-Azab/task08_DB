@@ -159,4 +159,9 @@ insert into sales.employees(salary)
 values(50000)
 */
 --==============================================
+--Q13. Retrieve employees hired between '2020-01-01' and '2021-01-01'.
+select *
+from sales.employees
+where hire_date between '2020-01-01' and '2021-01-01'
 
+--==============================================
