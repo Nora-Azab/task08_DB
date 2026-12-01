@@ -49,3 +49,27 @@ select CONCAT(ISNULL(first_name , 'no first') , '  ' , ISNULL(last_name , 'no la
 from sales.employees
 */
 --==============================================
+--Q04. Show the average salary of all employees. (Use AVG() function)
+
+select avg(salary) as [avg salary]  -- 132851.722200
+from sales.employees
+
+/*
+-----
+select *
+from sales.employees
+where salary is null
+-----
+select COUNT(*)   --101   =>     it count all null and not null salaraies :)
+from sales.employees
+-----
+select sum(salary)  --13285172.22
+from sales.employees
+-----
+select sum(salary)/count(*)  --131536.358613   wrong
+from sales.employees
+-----
+--avg() ignores null salarys
+*/
+--==============================================
+
