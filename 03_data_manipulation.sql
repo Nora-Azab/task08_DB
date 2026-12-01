@@ -72,4 +72,8 @@ from sales.employees
 --avg() ignores null salarys
 */
 --==============================================
-
+--Q05. Select employees whose salary is greater than 50000.
+select *
+from sales.employees
+where salary > 50000
+--==============================================
