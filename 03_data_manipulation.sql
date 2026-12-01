@@ -193,4 +193,10 @@ insert into sales.employees(first_name)
 values('Jane'),('John')
 */
 --==============================================
+--Q18. List employees with a salary ≤ 55000 and a hire date after '2022-01-01'.
+select *
+from sales.employees
+where salary <= 55000 and hire_date > '2022-01-01'
+
+--==============================================
 
