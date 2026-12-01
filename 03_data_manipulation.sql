@@ -219,3 +219,14 @@ fetch next 5 rows only
 
 --offset n rows fetch next m rows  => must with order by :)
 --==============================================
+--Q21. List employees hired after '2021-01-01' in alphabetical order.
+select *
+from sales.employees
+where hire_date > '2021-01-01'
+order by first_name , last_name
+
+----test if f_name null -> come first in the order :)
+--insert into sales.employees(last_name , hire_date)
+--values('dodo' , '2021-01-02')
+--==============================================
+
